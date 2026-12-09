@@ -282,17 +282,6 @@ Fitness_Ai/
  
 ---
  
-## 🔮 Future Improvements
- 
-- Add a frontend (React) using the PKCE login flow
-- Dockerise every service with Docker Compose
-- Add circuit breaker and retry with Resilience4j
-- Add Swagger / OpenAPI documentation
-- Add unit and integration tests
-- Add centralised logging and distributed tracing
- 
----
- 
 ## 👤 Author
  
 **Soham Sable** — [@SOHAMSABLE](https://github.com/SOHAMSABLE)
