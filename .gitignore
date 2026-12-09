@@ -1,0 +1,26 @@
+
+# IntelliJ
+.idea/
+*.iml
+
+# Maven / Gradle build output
+**/target/
+**/build/
+**/out/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Local configuration containing credentials
+**/application-local.yml
+**/application-local.yaml
+**/application-local.properties
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
